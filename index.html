@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate Premium Server Setup</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Orbitron',sans-serif;
+  background:#0f0f1a;
+  color:white;
+  overflow-x:hidden;
+  transition:0.4s;
+}
+
+/* Light Mode */
+body.light{
+  background:#f4f4f4;
+  color:#111;
+}
+
+/* Animated Stars */
+canvas{
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:-1;
+}
+
+header{
+  text-align:center;
+  padding:70px 20px;
+}
+
+h1{
+  font-size:3rem;
+  background:linear-gradient(90deg,#00f7ff,#ff00ff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{text-shadow:0 0 10px #00f7ff}
+  to{text-shadow:0 0 30px #ff00ff}
+}
+
+.toggle-btn{
+  position:absolute;
+  top:20px;
+  right:20px;
+  padding:8px 15px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  background:linear-gradient(90deg,#00f7ff,#ff00ff);
+  color:white;
+}
+
+.container{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:30px;
+  padding:40px 20px;
+}
+
+.card{
+  background:rgba(25,25,40,0.9);
+  width:320px;
+  padding:30px;
+  border-radius:20px;
+  backdrop-filter:blur(12px);
+  transition:0.5s;
+  opacity:0;
+  transform:translateY(60px);
+}
+
+.card.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+.card:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 40px #00f7ff;
+}
+
+.price{
+  font-size:2rem;
+  margin:15px 0;
+  color:#00ffcc;
+}
+
+ul{
+  list-style:none;
+  text-align:left;
+  font-size:0.9rem;
+}
+
+ul li{padding:6px 0}
+
+button.order{
+  margin-top:20px;
+  padding:12px 25px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:bold;
+  background:linear-gradient(90deg,#00f7ff,#ff00ff);
+  color:white;
+  transition:0.3s;
+}
+
+button.order:hover{
+  transform:scale(1.15);
+  box-shadow:0 0 20px #ff00ff;
+}
+
+footer{
+  text-align:center;
+  padding:40px;
+  opacity:0.6;
+  font-size:0.8rem;
+}
+
+@media(max-width:768px){
+  h1{font-size:2rem}
+  .card{width:90%}
+}
+</style></head>
+<body><canvas id="stars"></canvas> <button class="toggle-btn" onclick="toggleMode()">Toggle Mode</button>
+
+<header>
+<h1>ULTIMATE SERVER SETUP</h1>
+<p>Build Your Dream Minecraft Server With Professional Touch</p>
+</header><div class="container"><div class="card">
+<h2>LOW</h2>
+<div class="price">Rp20.000</div>
+<ul>
+<li>✔ Install Server</li>
+<li>✔ Plugin Basic</li>
+<li>✔ Config Simple</li>
+<li>✖ No Custom Feature</li>
+</ul>
+<button class="order" onclick="order('LOW')">Pesan</button>
+</div><div class="card">
+<h2>BASIC</h2>
+<div class="price">Rp75.000</div>
+<ul>
+<li>✔ Semua Fitur LOW</li>
+<li>✔ Rank & Permission</li>
+<li>✔ Scoreboard</li>
+<li>✔ Config Detail</li>
+</ul>
+<button class="order" onclick="order('BASIC')">Pesan</button>
+</div><div class="card">
+<h2>PREMIUM</h2>
+<div class="price">Rp150.000</div>
+<ul>
+<li>✔ Semua Fitur BASIC</li>
+<li>✔ Economy</li>
+<li>✔ Shop & NPC</li>
+<li>✔ Optimasi</li>
+<li>✔ Support 7 Hari</li>
+</ul>
+<button class="order" onclick="order('PREMIUM')">Pesan</button>
+</div><div class="card">
+<h2>DISCORD SETUP</h2>
+<div class="price">Rp50.000</div>
+<ul>
+<li>✔ Setup Server Discord</li>
+<li>✔ Role & Permission</li>
+<li>✔ Channel Profesional</li>
+<li>✔ Bot Basic Setup</li>
+<li>✔ Security & Anti Raid</li>
+</ul>
+<button class="order" onclick="order('DISCORD SETUP')">Pesan</button>
+</div></div><footer>
+© 2026 Ultimate Server Setup | Next Level Experience 🚀
+<div style="text-align:center;margin-bottom:30px;display:flex;justify-content:center;gap:15px;flex-wrap:wrap;">
+<a href="https://www.tiktok.com/@66554_1?_r=1&_t=ZS-94KPzsdiuP9" target="_blank" style="display:inline-block;padding:12px 25px;border-radius:10px;background:linear-gradient(90deg,#ff0050,#00f2ea);color:white;font-weight:bold;text-decoration:none;transition:0.3s;">Kunjungi TikTok</a><a href="https://wa.me/62887739753513" target="_blank" style="display:inline-block;padding:12px 25px;border-radius:10px;background:linear-gradient(90deg,#25D366,#128C7E);color:white;font-weight:bold;text-decoration:none;transition:0.3s;">Chat WhatsApp</a>
+
+<a href="https://discord.gg/XCpMYxQWE" target="_blank" style="display:inline-block;padding:12px 25px;border-radius:10px;background:linear-gradient(90deg,#5865F2,#404EED);color:white;font-weight:bold;text-decoration:none;transition:0.3s;">Join Discord Server</a>
+
+</div></footer><script>
+// Scroll Reveal
+const cards=document.querySelectorAll('.card');
+window.addEventListener('scroll',()=>{
+  const trigger=window.innerHeight*0.85;
+  cards.forEach(card=>{
+    const top=card.getBoundingClientRect().top;
+    if(top<trigger){card.classList.add('show');}
+  });
+});
+
+// Toggle Mode
+function toggleMode(){
+  document.body.classList.toggle('light');
+}
+
+// WhatsApp Order
+function order(pkg){
+  const phone="62887739753513";
+  const msg=`Halo, saya ingin pesan paket ${pkg} untuk setting server.`;
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,'_blank');
+}
+
+// Star Particle Background
+const canvas=document.getElementById('stars');
+const ctx=canvas.getContext('2d');
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+let stars=[];
+for(let i=0;i<120;i++){
+  stars.push({
+    x:Math.random()*canvas.width,
+    y:Math.random()*canvas.height,
+    r:Math.random()*2,
+    d:Math.random()*1
+  });
+}
+
+function drawStars(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  ctx.fillStyle='white';
+  stars.forEach(s=>{
+    ctx.beginPath();
+    ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+    ctx.fill();
+  });
+  moveStars();
+}
+
+function moveStars(){
+  stars.forEach(s=>{
+    s.y+=s.d;
+    if(s.y>canvas.height){s.y=0;s.x=Math.random()*canvas.width;}
+  });
+}
+
+setInterval(drawStars,33);
+
+window.addEventListener('resize',()=>{
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+});
+</script></body>
+  </html>
